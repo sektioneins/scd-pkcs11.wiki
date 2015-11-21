@@ -3,7 +3,7 @@
 * List keys  
 
   ```
-  $ ssh-keygen -D /usr/local/lib/scd-pkcs11.so`
+  $ ssh-keygen -D /usr/local/lib/scd-pkcs11.so
   ssh-rsa AAAAB3Nza...
   ```
 * Place the key in your `authorized_keys` file on the target host, e.g.  
