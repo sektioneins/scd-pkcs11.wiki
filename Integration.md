@@ -27,7 +27,7 @@
     User user
   ```
 
-## OpenVPN
+## OpenVPN Client
 
 * Preparation: Store or generate a public/private key pair on the smart card's authentication slot (id 03). In addition a signed certificate should be stored as certificate object in slot id 03 as well.
 
