@@ -22,7 +22,7 @@ make
 make install
 ```
 
-# Setup GPG agent socket
+# Setup gpg-agent socket
 
 SCD-PKCS#11 tries to find the gpg-agent socket in the following order:
 
