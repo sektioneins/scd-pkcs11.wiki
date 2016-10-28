@@ -1,17 +1,26 @@
 # Install dependencies
 
-You will need openssl/libressl, libassuan, libgpg-error and libgcrypt.
+This software depends on the following packages and libraries:
 
-Debian/Ubuntu:
+  * GnuPG version 2 (version 1 is not supported)
+  * GnuPG's smart card daemon (scdaemon)
+  * libassuan to connect to gpg-agent
+  * libgcrypt to parse S-expressions returned by scdaemon
+  * libgpg-error for proper error strings
+  * libssl (openssl or libressl) to extract CN, issuer and serial from X.509 certificate in DER format
+
+## Debian/Ubuntu:
 
 ```
-apt install libgpg-error-dev libgcrypt11-dev libassuan-dev libssl-dev
+apt install gnupg2 scdaemon libassuan-dev libgcrypt11-dev libgpg-error-dev libssl-dev
 ```
 
-macOS/OSX/Homebrew:
+## macOS/OSX/Homebrew:
+
+Assuming GPGTools (MacGPG) is already installed. Otherwise install `gnupg2` and `gpg-agent` packages, too.
 
 ```
-brew install libressl libassuan libgcrypt libgpg-error
+brew install libassuan libgcrypt libgpg-error libressl
 ```
 
 # Compile and install the module
