@@ -34,20 +34,21 @@
 * Server: Configure a normal TLS based OpenVPN server according to your requirements. ([example](https://openvpn.net/index.php/open-source/documentation/howto.html#server))
 
 * Client: Configure a normal TLS based OpenVPN client ([example] (https://openvpn.net/index.php/open-source/documentation/howto.html#client)), but replace `cert` and `key` options with pkcs11 related entries:
+
   ```
-pkcs11-providers /usr/local/lib/scd-pkcs11.so
-pkcs11-id 'SektionEins\x20GmbH/OpenPGP\x2DCard/D27600012401020/Virtual\x20token/03'
-pkcs11-cert-private 0
-pkcs11-private-mode 1
+  pkcs11-providers /usr/local/lib/scd-pkcs11.so
+  pkcs11-id 'SektionEins\x20GmbH/OpenPGP\x2DCard/D27600012401020/Virtual\x20token/03'
+  pkcs11-cert-private 0
+  pkcs11-private-mode 1
   ```
 
   `pkcs11-id` was queried:
   ```
-openvpn --show-pkcs11-ids /usr/local/lib/scd-pkcs11.so
+  openvpn --show-pkcs11-ids /usr/local/lib/scd-pkcs11.so
   ```
   ... or on OSX:
   ```
-/Applications/Tunnelblick.app/Contents/Resources/openvpn/default --show-pkcs11-ids /usr/local/lib/scd-pkcs11.so
+  /Applications/Tunnelblick.app/Contents/Resources/openvpn/default --show-pkcs11-ids /usr/local/lib/scd-pkcs11.so
   ```
 
   `pkcs11-private-mode 1` means to use the C_Sign method.
